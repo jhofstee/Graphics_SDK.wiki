@@ -6,10 +6,10 @@ This project goal is to make the PowerVR sgx as found on a am3517 work with a ma
 Driver Development Kit as released by Imagination Technologies. This is only available for licensees. Version number looks like 1.9ED2188537.
 
 ### PSP
-Platform Support Package. Releases by TI with integration for their platform. Many repositories carry a version like 4_09_00_01.
+Platform Support Package. Released by TI with integration for their platform. Many repositories carry a version like 4_09_00_01.
 
 ### Graphics SDK
-All packages need for Graphics but together. TI doesn't maintain this, the last version for the am3517 is e.g. 4_09_00_01. [old versions](http://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/gfxsdk/). It includes the DDK as binary blobs + glue driver.
+All packages need for Graphics put together. TI doesn't maintain this, the last version for the am3517 is e.g. 4_09_00_01. [old versions](http://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/gfxsdk/). It includes the DDK as binary blobs + glue driver.
 
 ### fbdev
 Deprecated but still alive and working. Easy for testing. Uses /dev/fb0 + custom? ioctls. This is a compile option, FBDEV=yes.
