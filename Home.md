@@ -12,7 +12,7 @@ Platform Support Package. Released by TI with integration for their platform. Ma
 All packages needed for Graphics put together. TI doesn't maintain this, the last version for the am3517 is e.g. 4_09_00_01. Old versions are available for download [here](http://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/gfxsdk/). It includes the DDK as binary blobs + glue driver.
 
 ### TI AM3517SDK
-Also [old](http://software-dl.ti.com/sitara_linux/esd/AM35xSDK/latest/index_FDS.html). Contains the Graphics SDK + BSP. Seems to have its own version numbering, latest is 06.00.00.00.
+Also [old](http://software-dl.ti.com/sitara_linux/esd/AM35xSDK/latest/index_FDS.html). Contains the Graphics SDK + BSP. Seems to have its own version numbering, latest supported version for the am3517 is 06.00.00.00.
 
 ### fbdev
 [Linux framebuffer](https://en.wikipedia.org/wiki/Linux_framebuffer). Deprecated but still alive and working. Easy for testing. Uses /dev/fb0 + custom? ioctls. This is a compile option, FBDEV=yes.
