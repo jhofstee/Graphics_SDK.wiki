@@ -12,7 +12,7 @@ Platform Support Package. Released by TI with integration for their platform. Ma
 All packages needed for Graphics put together. TI doesn't maintain this, the last version for the am3517 is e.g. 4_09_00_01. Old versions are available for download [here](http://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/gfxsdk/). It includes the DDK as binary blobs + glue driver.
 
 ### fbdev
-Deprecated but still alive and working. Easy for testing. Uses /dev/fb0 + custom? ioctls. This is a compile option, FBDEV=yes.
+[Linux framebuffer](https://en.wikipedia.org/wiki/Linux_framebuffer). Deprecated but still alive and working. Easy for testing. Uses /dev/fb0 + custom? ioctls. This is a compile option, FBDEV=yes.
 
 ### DRM
 [Direct Rendering Manager](https://en.wikipedia.org/wiki/Direct_Rendering_Manager). Succesor of the fbdev. Since X was the only user at the time, the compile option is SUPPORT_XORG=1. /dev/dri/cardX + ioctl is used. The pvr driver still uses [drm_legacy](https://github.com/openpvrsgx-devgroup/linux_openpvrsgx/blob/letux/pvrsrvkm-1.17.4948957/drivers/gpu/drm/pvrsgx/1.17.4948957/eurasia_km/services4/srvkm/env/linux/mmap.c#L71).
