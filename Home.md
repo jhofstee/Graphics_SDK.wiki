@@ -9,7 +9,7 @@ Driver Development Kit as released by Imagination Technologies. This is only ava
 Platform Support Package. Released by TI with integration for their platform. Many repositories carry a version like 4_09_00_01.
 
 ### Graphics SDK
-All packages need for Graphics put together. TI doesn't maintain this, the last version for the am3517 is e.g. 4_09_00_01. [old versions](http://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/gfxsdk/). It includes the DDK as binary blobs + glue driver.
+All packages needed for Graphics put together. TI doesn't maintain this, the last version for the am3517 is e.g. 4_09_00_01. [old versions](http://software-dl.ti.com/dsps/dsps_public_sw/sdo_sb/targetcontent/gfxsdk/). It includes the DDK as binary blobs + glue driver.
 
 ### fbdev
 Deprecated but still alive and working. Easy for testing. Uses /dev/fb0 + custom? ioctls. This is a compile option, FBDEV=yes.
