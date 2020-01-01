@@ -15,7 +15,7 @@ All packages needed for Graphics put together. TI doesn't maintain this, the las
 [Linux framebuffer](https://en.wikipedia.org/wiki/Linux_framebuffer). Deprecated but still alive and working. Easy for testing. Uses /dev/fb0 + custom? ioctls. This is a compile option, FBDEV=yes.
 
 ### DRM
-[Direct Rendering Manager](https://en.wikipedia.org/wiki/Direct_Rendering_Manager). Succesor of the fbdev. Since X was the only user at the time, the compile option is SUPPORT_XORG=1. /dev/dri/cardX + ioctl is used. The pvr driver still uses [drm_legacy](https://github.com/openpvrsgx-devgroup/linux_openpvrsgx/blob/letux/pvrsrvkm-1.17.4948957/drivers/gpu/drm/pvrsgx/1.17.4948957/eurasia_km/services4/srvkm/env/linux/mmap.c#L71).
+[Direct Rendering Manager](https://en.wikipedia.org/wiki/Direct_Rendering_Manager). Succesor of the fbdev. Since X was the only user at the time, the compile option is SUPPORT_XORG=1. Uses /dev/dri/cardX + ioctl is used. The pvr driver still uses [drm_legacy](https://github.com/openpvrsgx-devgroup/linux_openpvrsgx/blob/letux/pvrsrvkm-1.17.4948957/drivers/gpu/drm/pvrsgx/1.17.4948957/eurasia_km/services4/srvkm/env/linux/mmap.c#L71).
 
 ### DRI
 [Direct Rendering Interface](https://en.wikipedia.org/wiki/Direct_Rendering_Infrastructure) 3d acceleration it seems. It doesn't seem to work with the X server in this SDK. Perhaps check what happens is SUPPORT_DRI_DRM is disabled? If it is only for 3d accelaration, it is perhaps possible to drop the drm legacy dependency? [dri3wsegl](https://github.com/TexasInstruments/dri3wsegl) might work but getting DDK 1.14 to work might be a prerequist.
