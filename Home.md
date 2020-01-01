@@ -18,7 +18,7 @@ All packages needed for Graphics put together. TI doesn't maintain this, the las
 [Direct Rendering Manager](https://en.wikipedia.org/wiki/Direct_Rendering_Manager). Succesor of the fbdev. Since X was the only user at the time, the compile option is SUPPORT_XORG=1. Uses /dev/dri/cardX + ioctl. The pvr driver still uses [drm_legacy](https://github.com/openpvrsgx-devgroup/linux_openpvrsgx/blob/letux/pvrsrvkm-1.17.4948957/drivers/gpu/drm/pvrsgx/1.17.4948957/eurasia_km/services4/srvkm/env/linux/mmap.c#L71).
 
 ### DRI
-[Direct Rendering Interface](https://en.wikipedia.org/wiki/Direct_Rendering_Infrastructure) 3d acceleration it seems. It doesn't seem to work with the X server in this SDK. Perhaps check what happens is SUPPORT_DRI_DRM is disabled? If it is only for 3d accelaration, it is perhaps possible to drop the drm legacy dependency? [dri3wsegl](https://github.com/TexasInstruments/dri3wsegl) might work but getting DDK 1.14 to work might be a prerequist.
+[Direct Rendering Interface](https://en.wikipedia.org/wiki/Direct_Rendering_Infrastructure) 3d acceleration it seems. It doesn't seem to work with the X server in this SDK. Perhaps check what happens is SUPPORT_DRI_DRM is disabled? If it is only for 3d acceleration, it is perhaps possible to drop the drm legacy dependency? [dri3wsegl](https://github.com/TexasInstruments/dri3wsegl) might work but getting DDK 1.14 to work might be a prerequisite.
 
 ### EGL
 [Khronos Native Platform Graphics Interface / Embedded-System Graphics Library](https://en.wikipedia.org/wiki/EGL_(API)). Platform abstraction, e.g. implemented by [mesa](https://en.wikipedia.org/wiki/Mesa_(computer_graphics)). Likely to query capabilities / requests certain context etc. Besides:
