@@ -20,7 +20,7 @@ ls /dev/fb0
 ```
 
 ### Manual build
-Either build linux or do a make prepare. Make sure include/generated/utsrelease.h is the same as on the target. If not either edit it (but that will be reset every time, use LOCALVERSION or patch Linux not to create incompatible version strings.
+Either build linux or do a make prepare. Make sure include/generated/utsrelease.h is the same as on the target. If not either edit it (but that will be reset every time), use LOCALVERSION or patch Linux not to create incompatible version strings.
 
 make sure build.sh doesn't for X11, but only FB_DEV=yes and SUPPORT_XORG=0.
 ```
