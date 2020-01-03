@@ -1,6 +1,6 @@
 ### Installing the TI 4_09_00_01_hardfp Graphics SDK, fbdev version on linux 5.4 (deprecated)
 
-Checkout linux next to the Graphics SDK and make sure some version of [this patch](https://patchwork.kernel.org/patch/11298369/) is applied and add the following:
+Checkout linux next to the Graphics SDK and make sure some version of [this patch](https://patchwork.kernel.org/patch/11298369/) is applied and add the following to the dts:
 
 ```
 &sgx {
