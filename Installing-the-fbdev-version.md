@@ -13,6 +13,12 @@ For example the following CONFIGS should be enabled (as in not the DRM driver):
 * CONFIG_FB_OMAP2
 * CONFIG_FB_OMAP2_PANEL_DPI
 
+These should exist:
+```
+ls /sys/devices/platform/68000000.ocp/50000014.target-module/50000000.sgx
+ls /dev/fb0
+```
+
 ### Manual build
 Either build linux or do a make prepare. Make sure include/generated/utsrelease.h is the same as on the target. If not either edit it (but that will be reset every time, use LOCALVERSION or patch Linux not to create incompatible version strings.
 
