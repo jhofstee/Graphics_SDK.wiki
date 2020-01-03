@@ -15,7 +15,7 @@ All packages needed for Graphics put together. TI doesn't maintain this, the las
 Also [old](http://software-dl.ti.com/sitara_linux/esd/AM35xSDK/latest/index_FDS.html). Contains the Graphics SDK + BSP. Seems to have its own version numbering, latest supported version for the am3517 is 06.00.00.00.
 
 ### fbdev
-[Linux framebuffer](https://en.wikipedia.org/wiki/Linux_framebuffer). Deprecated but still alive and working. Easy for testing. Uses /dev/fb0 + custom? ioctls. This is a compile option, FBDEV=yes. [[Installing the fbdev version]]
+[Linux framebuffer](https://en.wikipedia.org/wiki/Linux_framebuffer). Deprecated but still alive and working. Easy for testing. Uses /dev/fb0 + custom? ioctls. This is a compile option, FBDEV=yes. See [[Installing the fbdev version]].
 
 ### DRM
 [Direct Rendering Manager](https://en.wikipedia.org/wiki/Direct_Rendering_Manager). Succesor of the fbdev. Since X was the only user at the time, the compile option is SUPPORT_XORG=1. Uses /dev/dri/cardX + ioctl. The pvr driver still uses [drm_legacy](https://github.com/openpvrsgx-devgroup/linux_openpvrsgx/blob/letux/pvrsrvkm-1.17.4948957/drivers/gpu/drm/pvrsgx/1.17.4948957/eurasia_km/services4/srvkm/env/linux/mmap.c#L71). libpvrDRMWSEGL.so is not yet included in this release though.
