@@ -31,7 +31,7 @@ Thereafter run eglinfo or one of the demos.
 ## QT5 build
 I let OE build qt5, but for this to work, GBM should not be enabled
 
-# check /etc/powervr.ini
+check /etc/powervr.ini
 ```
 [default]
 WindowSystem=libpvrPVR2D_FRONTWSEGL.so
