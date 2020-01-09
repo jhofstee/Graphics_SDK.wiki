@@ -13,4 +13,5 @@ dlopened library for Window System support. WindowSystem in powervr.ini controls
 * libpvrPVR2D_X11WSEGL.so (for integration with X11/KDrive only)
 
 ### DRM
-libpvrPVR2D_DRIWSEGL.so (for integration with X11/DRI/DRM drivers only) 
+libpvrPVR2D_DRIWSEGL.so (for integration with X11/DRI/DRM drivers only)
+For some reason this shared object depends on X11 libraries in the Graphics_SDK_4_09_00_01. Which seems like it is not worth looking into.
