@@ -6,7 +6,7 @@ dlopened library for Window System support. WindowSystem in powervr.ini controls
 * libpvrPVR2D_FLIPWSEGL.so (for VSync synchronised writes to Framebuffer - slower, but avoids tearing)
 * libpvrPVR2D_BLITWSEGL.so (for direct writes to back-buffer, which later gets written to FrameBuffer with sync)
 
-### QT4
+### QT4 [source](https://github.com/openwebos/qt/blob/master/src/plugins/gfxdrivers/powervr/QWSWSEGL/pvrqwswsegl.c#L415)
 * libpvrQWSWSEGL.so (for integration with Qt/Embedded only - this library comes from the Qt/Embedded package)
 
 ### Old? X11
