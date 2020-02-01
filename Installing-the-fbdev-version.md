@@ -1,15 +1,6 @@
 ### Installing the TI 4_09_00_01_hardfp Graphics SDK, fbdev version on linux 5.4 (deprecated)
 
-Checkout linux next to this Graphics SDK and make sure some version of [this patch](https://patchwork.kernel.org/patch/11298369/) is applied and add the following to the dts:
-
-```
-&sgx {
-    status = "okay";
-};
-```
-
 For example the following CONFIGS should be enabled (as in not the DRM driver):
-* CONFIG_RESET_TI_SYSCON
 * CONFIG_FB_OMAP2
 * CONFIG_FB_OMAP2_PANEL_DPI
 
@@ -48,3 +39,6 @@ Before starting an QT5 app, adjust the ENV:
 export QT_QPA_PLATFORM=eglfs
 export QT_QPA_EGLFS_INTEGRATION=none
 ```
+
+## OE-build
+Currently here https://github.com/victronenergy/meta-victronenergy/commits/jeroen/ccgx_sgx_v1.9_fbdev
