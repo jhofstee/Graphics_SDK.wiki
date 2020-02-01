@@ -6,7 +6,6 @@ For example the following CONFIGS should be enabled (as in not the DRM driver):
 
 These should exist:
 ```
-ls /sys/devices/platform/68000000.ocp/50000014.target-module/50000000.sgx
 ls /dev/fb0
 ```
 
