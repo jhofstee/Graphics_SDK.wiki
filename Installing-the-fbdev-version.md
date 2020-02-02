@@ -4,7 +4,7 @@ For example the following CONFIGS should be enabled (as in not the DRM driver):
 * CONFIG_FB_OMAP2
 * CONFIG_FB_OMAP2_PANEL_DPI
 
-These should exist:
+This should exist:
 ```
 ls /dev/fb0
 ```
